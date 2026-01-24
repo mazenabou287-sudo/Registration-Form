@@ -1,42 +1,114 @@
 body{
-    background-color: rgb(2, 4, 31);
-    height : 100vh;
-     display : flex;
-    flex-wrap: wrap;
-    align-items : center;
-    justify-content : center;
-    align-content: center;
+    background: rgb(26, 24, 24);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 100vw;
+    height:100vh;
+    position: relative;
+    overflow: hidden;
+}
+.circle{
+    width:600px;
+    height: 80vh;
+    background-color: red;
+    border-radius:50%;
+    justify-content: row reverse;
+    position: absolute;
+    right: -300px;
+    z-index: 1;
+}
+.logo{
+    color:white;
+    text-decoration: none;
+    font-size: xx-large;
+    margin-left: 20px;
+}
+.container{
+    background: rgb(34, 32, 32);
+    width:80vw;
+    height: 80vh;
+    border-radius: 20px 20px 20px 20px;
+    text-decoration: none;
+    margin-left: 20px;
+    
+}
+ul {
+    display: flex;
+    gap: 30px;
+    margin-right: 20px;
+    list-style: none;
+    z-index: 3;
+}
+ul a{
+    display: flex;
+    color: white;
+    text-decoration: none;
+    font-size: large;
+    justify-content: space-evenly;
+    text-transform: uppercase;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.img{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 110px;
+}
+img{
+    width: 400px;
+    height: auto;
+    z-index: 2;
+}
+ul a:hover{
+    text-decoration: underline;
+}
 
+.content{
+    margin-top: -250px;
+    margin-left: 50px;
+    width: 200px;
+    z-index: 3;
+    position: relative;
 }
-h1{
-    color : white;
-    margin-bottom : 20px;
-}
-form{
-    display : flex;
-    flex-wrap: wrap;
-    gap:5px ;
-    background-color: rgb(21, 21, 128);
-    padding  : 10px;
-    border-radius : 10px;
-    width: 80%;
-}
-form input {
-    background-color: rgb(26, 26, 94);
-    border: none;
-    outline: none;
-    color:white;
+.address{
+    font-size: 25px;
+    line-height: 1.2;
+    text-transform: uppercase;
+}  
+button{
+    margin-top: 20px;
     padding: 10px 20px;
+    background-color: red;
+    color: white;
+    border: 1px solid red;
     border-radius: 5px;
-    flex-grow: 1;
-}
-form button {
-    background-color: rgb(9, 13, 73);
-    border: none;
-    outline: none;
-    color:white;
-    padding: 10px 20px;
-    border-radius: 5px;
+    text-transform: uppercase;
     cursor: pointer;
-    flex-grow: 1;
+} 
+button:hover{
+    background-color: transparent;
+    text-decoration: underline;
+}
+@media (max-width: 768px){
+    .container{
+        width: 90vw;
+        height: 90vh;
+    }
+    .img img{
+        width: 300px;
+    }
+    .content{
+        margin-top: -200px;
+        margin-left: 20px;
+        width: 150px;
+    }
+    .address{
+        font-size: 20px;
+    } 
 }
